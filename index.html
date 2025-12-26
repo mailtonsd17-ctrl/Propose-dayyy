@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Propose Day</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Segoe UI', sans-serif;
+        overflow: hidden;
+        color: white;
+    }
+
+    .container {
+        text-align: center;
+        animation: fadeIn 2s ease;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 30px;
+        animation: pulseText 2s infinite;
+    }
+
+    button {
+        padding: 15px 35px;
+        font-size: 1.2rem;
+        border: none;
+        border-radius: 30px;
+        background: linear-gradient(135deg, #ff5f9e, #ff85c1);
+        color: white;
+        cursor: pointer;
+        animation: pulseBtn 1.8s infinite;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 20px #ff85c1;
+    }
+
+    @keyframes pulseText {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes pulseBtn {
+        0% { box-shadow: 0 0 0 0 rgba(255,133,193,0.7); }
+        70% { box-shadow: 0 0 0 20px rgba(255,133,193,0); }
+        100% { box-shadow: 0 0 0 0 rgba(255,133,193,0); }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+
+<body>
+<div class="container">
+    <h1>Will you be mine forever, Divya? ❤️</h1>
+    <button onclick="goNext()">Yes, of course!</button>
+</div>
+
+<script>
+function goNext() {
+    window.location.href = "page2.html";
+}
+</script>
+</body>
+</html>
